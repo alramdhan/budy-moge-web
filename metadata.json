@@ -1,0 +1,6 @@
+{
+  "name": "Budy moge Harley",
+  "description": "Motorcycle repair shop spesialis Harley-Davidson & motor besar di Jambu Luwuk, Ciawi, Kabupaten Bogor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

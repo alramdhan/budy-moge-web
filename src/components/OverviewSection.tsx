@@ -2,6 +2,8 @@ import {ArrowRight} from 'lucide-react';
 import {motion} from 'motion/react';
 import {SHOP_INFO} from '../utils/workshopLogic';
 import {ImageFrame} from './ImageFrame';
+import WorkshopEngine01 from '/src/assets/images/workshop_precision_engine_1795660606549.jpg';
+import RiderApparel01 from '/src/assets/images/rider_apparel_corner_1795660607239.jpg';
 
 interface OverviewSectionProps {
   averageRating: number;
@@ -138,7 +140,7 @@ export function OverviewSection({
               <div className="grid h-full grid-cols-1 md:grid-cols-12">
                 <div className="min-h-[220px] md:col-span-6">
                   <ImageFrame
-                    src="/src/assets/images/workshop_precision_engine_1795660606549.jpg"
+                    src={WorkshopEngine01}
                     alt="Mekanik menyetel torsi mesin V-Twin Harley-Davidson dengan kunci torsi presisi"
                     fallbackTitle="Precision V-Twin Tuning"
                     className="h-full w-full"
@@ -250,7 +252,7 @@ export function OverviewSection({
               <div className="grid h-full grid-cols-1 md:grid-cols-12">
                 <div className="min-h-[220px] md:col-span-6">
                   <ImageFrame
-                    src="/src/assets/images/rider_apparel_corner_1795660607239.jpg"
+                    src={RiderApparel01}
                     alt="Sudut apparel bengkel berisi jaket kulit hitam, helm open-face, dan sarung tangan motor"
                     fallbackTitle="Apparel & Rider Lounge"
                     className="h-full w-full"

@@ -3,6 +3,7 @@ import {motion} from 'motion/react';
 import {SHOP_INFO} from '../utils/workshopLogic';
 import {EagleMark} from './EagleMark';
 import {ImageFrame} from './ImageFrame';
+import HeroHarley from '/public/assets/aistudio/7fae6ec103a446c3ab1d8ef691c5db60_tplv-wopfjsm1ax-aigc_resize_mark_720_720_5b096ff6.webp';
 
 interface HeroSectionProps {
   onReserveClick: () => void;
@@ -87,12 +88,12 @@ export function HeroSection({onReserveClick}: HeroSectionProps) {
           >
             <div className="relative h-full min-h-[300px] overflow-hidden rounded-xl border border-white/10 lg:min-h-[460px]">
               <ImageFrame
-                src="/assets/aistudio/7fae6ec103a446c3ab1d8ef691c5db60_tplv-wopfjsm1ax-aigc_resize_mark_720_720_5b096ff6.webp"
+                src={HeroHarley}
                 alt="Deretan motor besar Harley-Davidson dan cruiser touring di dalam bengkel Budy moge Harley Ciawi"
                 fallbackTitle="Budy moge Harley — Workshop Bay"
                 priority
                 className="h-full w-full"
-                imgClassName="object-[80%_center] transition-transform duration-700 ease-out hover:scale-[1.02]"
+                imgClassName="object-[82%_center] transition-transform duration-700 ease-out hover:scale-[1.02]"
               />
               <div
                 aria-hidden="true"

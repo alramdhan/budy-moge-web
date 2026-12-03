@@ -2,6 +2,7 @@ import {motion} from 'motion/react';
 import {SHOP_INFO} from '../utils/workshopLogic';
 import {EagleMark} from './EagleMark';
 import {ImageFrame} from './ImageFrame';
+import EagleCustomTank from '/src/assets/images/eagle_custom_tank_1795660605859.jpg';
 
 const HERITAGE_POINTS = [
   {
@@ -38,7 +39,7 @@ export function AboutSection() {
           >
             <div className="relative h-full min-h-[340px] overflow-hidden rounded-xl border border-white/10">
               <ImageFrame
-                src="/src/assets/images/eagle_custom_tank_1795660605859.jpg"
+                src={EagleCustomTank}
                 alt="Tangki bensin Harley-Davidson hitam matte dengan emblem elang kuningan di atas mesin V-Twin"
                 fallbackTitle="Emblem Elang — Budy moge Harley"
                 className="h-full w-full"
